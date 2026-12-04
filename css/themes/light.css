@@ -6,14 +6,14 @@
 
   --text-primary: #1A1A1C;
   --text-secondary: #5E5E66;
-  --text-tertiary: #9A9AA1;
+  --text-tertiary: #6C6C74;
 
   --border: rgba(20, 18, 16, 0.07);
   --border-strong: rgba(20, 18, 16, 0.14);
 
-  --accent: #C95B3A;
+  --accent: #C15434;
   --accent-hover: #B14B2C;
-  --accent-soft: rgba(201, 91, 58, 0.10);
+  --accent-soft: rgba(193, 84, 52, 0.10);
   --accent-text: #FFFFFF;
 
   --shadow-sm:

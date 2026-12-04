@@ -30,7 +30,16 @@ window.WEBSITES = [
   },
 
   {
-    id: "3 gradient",
+    id: "3 SF Icons",
+    name: "SF Icons",
+    shortDescription: "SF icons database",
+    fullDescription: "",
+    link: "https://scottsimon1180.github.io/sf/",
+    screenshots: 1,
+  },
+
+  {
+    id: "4 gradient",
     name: "Gradient Generator",
     shortDescription: "Design smooth, industry-grade gradients and export them as high-quality PNGs.",
     fullDescription: "• Adjust output resolution with support for up to 8K rendering\n• Fully customize gradient colors with advanced editing options\n• Adjust gradient angle and direction\n• Choose between linear and angular gradient\n• Export gradients losslessly in PNG format",
@@ -39,7 +48,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "4 imageDeck",
+    id: "5 imageDeck",
     name: "Image Deck",
     shortDescription: "",
     fullDescription: "",
@@ -47,7 +56,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "5 binary",
+    id: "6 binary",
     name: "Binary Converter",
     shortDescription: "Convert text to binary and back again in an instant.",
     fullDescription: "Translate plain text into binary code and decode binary back into readable text in real time. A clean, straightforward converter for learning how characters map to bits, debugging encodings, or just having fun with 1s and 0s.",
@@ -56,7 +65,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "6 picker",
+    id: "7 picker",
     name: "Color Picker",
     shortDescription: "An iOS-style color picker for grabbing and converting colors with ease.",
     fullDescription: "Pick colors through a familiar iOS-inspired interface and instantly read their values across HEX, RGB, and HSL. Whether you're matching an existing palette or sampling a single shade, it makes capturing and converting colors quick and intuitive.",
@@ -65,7 +74,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "7 prompt",
+    id: "8 prompt",
     name: "Prompt - Text Editor",
     shortDescription: "A clean, distraction-free text editor built for focused writing.",
     fullDescription: "Prompt is a minimal, keyboard-friendly text editor that strips away the clutter so you can concentrate on the words. With a calm interface and quiet focus, it's built for drafting, note-taking, and writing without interruption.",
@@ -74,7 +83,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "8 htmlTester",
+    id: "9 htmlTester",
     name: "HTML Viewer",
     shortDescription: "Paste and preview HTML projects instantly in a live sandbox.",
     fullDescription: "Test and preview your HTML, CSS, and JavaScript in a self-contained sandbox without setting up a project or a server. Paste your code and watch it render live — perfect for quick experiments, snippets, and debugging on the fly.",
@@ -83,7 +92,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "9 iconTester",
+    id: "10 iconTester",
     name: "Icon Tester",
     shortDescription: "",
     fullDescription: "",
@@ -92,7 +101,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "10 imageComparer",
+    id: "11 imageComparer",
     name: "Image Comparer",
     shortDescription: "Compare two same size images pixel-by-pixel.",
     fullDescription: "Pixel Compare is a mobile-friendly web app that performs frame-accurate, pixel-by-pixel comparison of two same-resolution images.\n\n-Render a live color-coded difference map\n-View precision stats showing divergent and convergent pixel counts as well as percentages.",
@@ -100,7 +109,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "11 svgOptimizer",
+    id: "12 svgOptimizer",
     name: "SVG Optimizer",
     shortDescription: "Simple SVG Optimizer",
     fullDescription: "",
@@ -109,7 +118,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "12 UTCconverter",
+    id: "13 UTCconverter",
     name: "UTC to CST Converter",
     shortDescription: "Quickly convert UTC to CST. Useful for Claude Status Page",
     fullDescription: "",
@@ -118,7 +127,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "13 time",
+    id: "14 time",
     name: "Time Clock",
     shortDescription: "Track your hours worked throughout the day and calculate your earnings!",
     fullDescription: "",
