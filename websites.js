@@ -34,8 +34,8 @@ window.WEBSITES = [
     name: "SF Icons",
     shortDescription: "SF icons database",
     fullDescription: "",
-    link: "https://scottsimon1180.github.io/sf/",
-    screenshots: 1,
+    link: "https://scottsimon1180.github.io/SF-Icons",
+    screenshots: 3,
   },
 
   {
@@ -48,24 +48,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "5 imageDeck",
-    name: "Image Deck",
-    shortDescription: "",
-    fullDescription: "",
-    link: "https://scottsimon1180.github.io/imageDeck",
-  },
-
-  {
-    id: "6 binary",
-    name: "Binary Converter",
-    shortDescription: "Convert text to binary and back again in an instant.",
-    fullDescription: "Translate plain text into binary code and decode binary back into readable text in real time. A clean, straightforward converter for learning how characters map to bits, debugging encodings, or just having fun with 1s and 0s.",
-    link: "https://scottsimon1180.github.io/binary",
-    screenshots: 4,
-  },
-
-  {
-    id: "7 picker",
+    id: "5 picker",
     name: "Color Picker",
     shortDescription: "An iOS-style color picker for grabbing and converting colors with ease.",
     fullDescription: "Pick colors through a familiar iOS-inspired interface and instantly read their values across HEX, RGB, and HSL. Whether you're matching an existing palette or sampling a single shade, it makes capturing and converting colors quick and intuitive.",
@@ -74,7 +57,33 @@ window.WEBSITES = [
   },
 
   {
-    id: "8 prompt",
+    id: "6 iOS 6 Simulator",
+    name: "iOS 6 Simulator",
+    shortDescription: "Reexperience iOS 6!",
+    fullDescription: "",
+    link: "https://scottsimon1180.github.io/iOS-6-Simulator",
+    screenshots: 2,
+  },
+
+  {
+    id: "7 imageDeck",
+    name: "Image Deck",
+    shortDescription: "",
+    fullDescription: "",
+    link: "https://scottsimon1180.github.io/imageDeck",
+  },
+
+  {
+    id: "8 binary",
+    name: "Binary Converter",
+    shortDescription: "Convert text to binary and back again in an instant.",
+    fullDescription: "Translate plain text into binary code and decode binary back into readable text in real time. A clean, straightforward converter for learning how characters map to bits, debugging encodings, or just having fun with 1s and 0s.",
+    link: "https://scottsimon1180.github.io/binary",
+    screenshots: 4,
+  },
+
+  {
+    id: "9 prompt",
     name: "Prompt - Text Editor",
     shortDescription: "A clean, distraction-free text editor built for focused writing.",
     fullDescription: "Prompt is a minimal, keyboard-friendly text editor that strips away the clutter so you can concentrate on the words. With a calm interface and quiet focus, it's built for drafting, note-taking, and writing without interruption.",
@@ -83,7 +92,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "9 htmlTester",
+    id: "10 htmlTester",
     name: "HTML Viewer",
     shortDescription: "Paste and preview HTML projects instantly in a live sandbox.",
     fullDescription: "Test and preview your HTML, CSS, and JavaScript in a self-contained sandbox without setting up a project or a server. Paste your code and watch it render live — perfect for quick experiments, snippets, and debugging on the fly.",
@@ -92,7 +101,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "10 iconTester",
+    id: "11 iconTester",
     name: "Icon Tester",
     shortDescription: "",
     fullDescription: "",
@@ -101,7 +110,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "11 imageComparer",
+    id: "12 imageComparer",
     name: "Image Comparer",
     shortDescription: "Compare two same size images pixel-by-pixel.",
     fullDescription: "Pixel Compare is a mobile-friendly web app that performs frame-accurate, pixel-by-pixel comparison of two same-resolution images.\n\n-Render a live color-coded difference map\n-View precision stats showing divergent and convergent pixel counts as well as percentages.",
@@ -109,7 +118,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "12 svgOptimizer",
+    id: "13 svgOptimizer",
     name: "SVG Optimizer",
     shortDescription: "Simple SVG Optimizer",
     fullDescription: "",
@@ -118,7 +127,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "13 UTCconverter",
+    id: "14 UTCconverter",
     name: "UTC to CST Converter",
     shortDescription: "Quickly convert UTC to CST. Useful for Claude Status Page",
     fullDescription: "",
@@ -127,7 +136,7 @@ window.WEBSITES = [
   },
 
   {
-    id: "14 time",
+    id: "15 time",
     name: "Time Clock",
     shortDescription: "Track your hours worked throughout the day and calculate your earnings!",
     fullDescription: "",
