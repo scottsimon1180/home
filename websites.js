@@ -25,7 +25,7 @@ window.WEBSITES = [
     name: "SVG Editor",
     shortDescription: "Shrink and clean up SVG files without losing quality.",
     fullDescription: "SVG Tool is a browser-based utility for importing, editing, optimizing, and exporting SVG files for web use.\n\nFeatures:\n- Import SVG files from disk\n- Paste raw SVG code directly into the app\n- Preview the imported SVG before export\n- View artboard width and height\n- View ink-bound width and height\n- Edit artboard/viewBox dimensions\n- Edit ink-bound dimensions\n- Lock aspect ratios while resizing\n- Link artboard and ink scaling\n- Align artwork horizontally or vertically\n- Fit the artboard to the visible artwork bounds\n- Toggle between fit-to-view and native-size preview modes\n- Inspect SVG layers/shapes\n- Toggle individual layer visibility\n- Edit layer fill colors\n- Edit layer stroke colors\n- Adjust layer opacity\n- Adjust layer stroke width\n- Link matching layer colors for grouped color edits\n- Reset individual layers or all layers\n- Choose between CSS-based currentColor output and preserved original colors\n- Optimize SVG markup for cleaner HTML/web use\n- Copy optimized SVG code to the clipboard\n- Save optimized SVG files\n- Export PNG files from the optimized SVG\n- Set PNG export width and height\n- Preserve PNG resolution while adjusting size\n- Export PNGs with transparent, black, white, custom color, or gradient backgrounds\n- Clip PNG exports to ink bounds\n- Use a built-in color and gradient picker\n- Use an eyedropper tool for color selection\n- Run locally as a single-page web app with no build step\n",
-    link: "https://scottsimon1180.github.io/svgEditor",
+    link: "https://svgoria.com/",
     screenshots: 7,
   },
 
@@ -66,7 +66,15 @@ window.WEBSITES = [
   },
 
   {
-    id: "7 imageDeck",
+    id: "7 App Icon Generator",
+    name: "App Icon Generator",
+    shortDescription: "generate app icons!",
+    fullDescription: "",
+    link: "https://scottsimon1180.github.io/app-icon-generator/",
+  },
+
+  {
+    id: "8 imageDeck",
     name: "Image Deck",
     shortDescription: "",
     fullDescription: "",
@@ -74,21 +82,12 @@ window.WEBSITES = [
   },
 
   {
-    id: "8 binary",
+    id: "9 binary",
     name: "Binary Converter",
     shortDescription: "Convert text to binary and back again in an instant.",
     fullDescription: "Translate plain text into binary code and decode binary back into readable text in real time. A clean, straightforward converter for learning how characters map to bits, debugging encodings, or just having fun with 1s and 0s.",
     link: "https://scottsimon1180.github.io/binary",
     screenshots: 4,
-  },
-
-  {
-    id: "9 prompt",
-    name: "Prompt - Text Editor",
-    shortDescription: "A clean, distraction-free text editor built for focused writing.",
-    fullDescription: "Prompt is a minimal, keyboard-friendly text editor that strips away the clutter so you can concentrate on the words. With a calm interface and quiet focus, it's built for drafting, note-taking, and writing without interruption.",
-    link: "https://scottsimon1180.github.io/prompt",
-    screenshots: 1,
   },
 
   {
@@ -141,6 +140,15 @@ window.WEBSITES = [
     shortDescription: "Track your hours worked throughout the day and calculate your earnings!",
     fullDescription: "",
     link: "https://scottsimon1180.github.io/timeClock/",
+    screenshots: 1,
+  },
+
+  {
+    id: "16 prompt",
+    name: "Prompt - Text Editor",
+    shortDescription: "A clean, distraction-free text editor built for focused writing.",
+    fullDescription: "Prompt is a minimal, keyboard-friendly text editor that strips away the clutter so you can concentrate on the words. With a calm interface and quiet focus, it's built for drafting, note-taking, and writing without interruption.",
+    link: "https://scottsimon1180.github.io/prompt",
     screenshots: 1,
   },
 
